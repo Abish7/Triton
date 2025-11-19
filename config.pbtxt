@@ -1,17 +1,22 @@
-name: "model1"
+name: "model6"
 platform: "onnxruntime_onnx"
 max_batch_size: 0
 input [
   {
     name: "images"
     data_type: TYPE_FP32
-    dims: [1, 3, 2016, 2016]
+    dims: [1, 3, 640, 640]
   }
 ]
+
 output [
   {
     name: "output0"
     data_type: TYPE_FP32
-    dims: [1, 250047, 8]
+    dims: [1, 37, 8400]  },
+  {
+    name: "output1"
+    data_type: TYPE_FP32
+    dims: [1, 32, 160, 160]
   }
 ]
